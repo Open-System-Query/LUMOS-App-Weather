@@ -1,0 +1,20 @@
+{
+  "id": "weather",
+  "name": "Weather",
+  "version": "1.0.0",
+  "category": "Information",
+  "brandHex": "#1E5B88",
+  "permissions": [
+    "HardwareNetwork"
+  ],
+  "services": [
+    "ILumosLocationService",
+    "ILumosSensorService",
+    "ILumosNetworkService",
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Weather.AppModule"
+}
