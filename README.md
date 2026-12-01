@@ -1,6 +1,6 @@
 ﻿# LUMOS-App-Weather
 
-Weather forecasts and saved cities application for [LUMOS](https://github.com/Open-System-Query/LUMOS).
+Weather forecasts and saved cities application for [LUMOS](https://github.com/Open-System-Query/lumos).
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
